@@ -12,7 +12,8 @@ Made by Conor, an indie developer who had severe adult acne, went through benzoy
 - Graphs line your pimple count up against everything else over your last 21 entries, so you can see what moves with your breakouts.
 - Photo timeline: every day's photos in one place, so your before and after is always a scroll away.
 - Routine reminders: multiple reminders with custom repeats (for example morning and night, daily or weekly).
-- Private: photos taken in SkinTheory stay in SkinTheory, not in your gallery, camera roll or phone photo memories. Photos and entries are saved locally on your phone (not in the cloud) for as long as you keep the app, and move to a new phone if you transfer all your phone's data.
+- Private: photos taken in SkinTheory stay in SkinTheory, not in your gallery, camera roll or phone photo memories. Photos and entries are saved locally on your phone for as long as you keep the app, and usually move to a new phone if you transfer all your phone's data (not guaranteed).
+- Lab+ backup (optional): keeps a private copy of your entries and photos in the cloud and the same on all your phones, so a lost phone doesn't mean a lost skin history. Only you can see it. If Lab+ ends, the backup is kept for 6 months. Details: https://skintheory.app/backup/
 
 ## Track a treatment, and what's around it
 
@@ -20,7 +21,7 @@ SkinTheory doesn't just track your journey with a cream or medication (isotretin
 
 ## Pricing
 
-SkinTheory is free, and free for all your own data, forever: your photos, entries and history are never locked behind a paywall. Lab+ is an optional upgrade that adds extra trackers and graph features. Any 2 Lab+ trackers can be used for free at a time.
+SkinTheory is free, and free for all your own data, forever: your photos, entries and history are never locked behind a paywall. Lab+ is an optional upgrade that adds extra trackers, graph features and cloud backup across your phones. Any 2 Lab+ trackers can be used for free at a time.
 
 ## Positioning
 
@@ -40,6 +41,7 @@ Each acne trigger guide grades how strong the research is for a link with acne i
 - Home: https://skintheory.app/
 - About (founder story): https://skintheory.app/about.html
 - How SkinTheory compares with other ways to track acne: https://skintheory.app/compare/
+- Lab+ backup, and what stays free: https://skintheory.app/backup/
 - Acne triggers (what the evidence says, an A to D evidence grade, sources, and how to test each one): https://skintheory.app/acne-triggers/
   - Your period and hormonal acne (A): https://skintheory.app/acne-triggers/period/
   - Dairy (B): https://skintheory.app/acne-triggers/dairy/

@@ -961,3 +961,177 @@
     gap: 12px;
   }
 }
+
+/* Backup page (/backup/): the app's backup art beside the title, and the two plan cards. */
+
+.bk-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.bk-eyebrow {
+  width: fit-content;
+  margin: 14px 0 0;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #f0ebff;
+  color: #6d3fe0;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.bk-art {
+  max-width: 460px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.bk-art > svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.bk-halo {
+  fill: #e9e1ff;
+}
+
+.bk-trail {
+  fill: none;
+  stroke: #c9b8ff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 1 7;
+  animation: bk-march 1s linear infinite;
+}
+
+.bk-cloud,
+.bk-tick {
+  stroke: #8b5cf6;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bk-cloud {
+  fill: #f0ebff;
+}
+
+.bk-tick {
+  fill: none;
+  stroke-dasharray: 8;
+  animation: bk-tick 0.4s 0.9s var(--ease-out) backwards;
+}
+
+.bk-cloud-in,
+.bk-cloud-drift,
+.bk-pop,
+.bk-bob {
+  transform-box: fill-box;
+}
+
+.bk-cloud-in {
+  transform-origin: center;
+  animation: bk-float-in 0.52s 0.35s var(--ease-spring) backwards;
+}
+
+.bk-cloud-drift {
+  animation: bk-drift 1.5s 0.9s ease-in-out infinite alternate;
+}
+
+.bk-pop {
+  transform-origin: center;
+  animation: bk-pop 0.5s 0.1s var(--ease-spring) backwards;
+}
+
+.bk-bob {
+  transform-origin: 50% 90%;
+  animation: bk-bob 2.3s ease-in-out infinite alternate;
+}
+
+.bk-cheek {
+  fill: #f05a8e;
+  opacity: 0.28;
+}
+
+.bk-face {
+  fill: none;
+  stroke: #013193;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+
+@keyframes bk-march {
+  to { stroke-dashoffset: -8; }
+}
+
+@keyframes bk-tick {
+  from { stroke-dashoffset: 8; }
+}
+
+@keyframes bk-float-in {
+  from { opacity: 0; transform: translateY(5px) scale(0.6); }
+}
+
+@keyframes bk-drift {
+  to { transform: translateY(-1.5px); }
+}
+
+@keyframes bk-pop {
+  from { opacity: 0; transform: scale(0.3); }
+}
+
+@keyframes bk-bob {
+  from { transform: translateY(0) rotate(-3deg); }
+  to { transform: translateY(-8px) rotate(3deg); }
+}
+
+.bk-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0 8px;
+}
+
+.bk-plan {
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+}
+
+.bk-plan-plus {
+  border-color: #d9ccff;
+  background: #f7f4ff;
+}
+
+.prose .bk-plan h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+}
+
+.prose .bk-plan ul {
+  margin: 0;
+  padding-left: 1.1em;
+  font-size: 1rem;
+}
+
+@media (max-width: 820px) {
+  .bk-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .bk-art {
+    order: -1;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 520px) {
+  .bk-plans {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
