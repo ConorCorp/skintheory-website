@@ -14,6 +14,7 @@ initStoreLinks();
 initReveals();
 initReel();
 initEmailLinks();
+initStoreClicks();
 
 function initHeader() {
   const header = document.querySelector('[data-header]');
@@ -110,5 +111,29 @@ function initEmailLinks() {
     const address = link.dataset.email.split('|').join('@');
     link.href = 'mailto:' + address;
     if (link.textContent.includes('(at)')) link.textContent = address;
+  });
+}
+
+// Reports each click on a store link to Google Analytics as "store_click", with the
+// store and where on the page it was, so a page change can be judged by how many
+// visitors go on to a store. Pages without the Google tag simply skip it.
+function initStoreClicks() {
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest?.('a[href]');
+    if (!link || typeof window.gtag !== 'function') return;
+
+    const store = link.href.includes('apps.apple.com')
+      ? 'app_store'
+      : link.href.includes('play.google.com')
+        ? 'google_play'
+        : null;
+    if (!store) return;
+
+    const section = link.closest('header, section, footer');
+    window.gtag('event', 'store_click', {
+      store,
+      placement: section?.id || section?.className.split(' ')[0] || 'page',
+      page_path: window.location.pathname,
+    });
   });
 }
