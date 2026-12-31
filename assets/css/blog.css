@@ -962,7 +962,7 @@
   }
 }
 
-/* Cloud Sync page (/cloud-sync/): the app's backup art beside the title, and the two plan cards. */
+/* Backup page (/backup/): the app's backup art beside the title, and the two plan cards. */
 
 .bk {
   --post-col: 780px;
