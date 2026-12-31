@@ -977,8 +977,18 @@
   max-width: var(--post-col);
 }
 
-.bk-hero .post-title {
-  font-size: clamp(2.4rem, 1.6rem + 2.6vw, 3.4rem);
+.bk-tagline {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.35rem, 1.2rem + 0.8vw, 1.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--blue);
+}
+
+.bk-hero .post-lede {
+  margin-top: 14px;
 }
 
 .bk-eyebrow {
