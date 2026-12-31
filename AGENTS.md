@@ -98,7 +98,9 @@ whenever features, trackers or pricing change:
 - `robots.txt`: allows all crawlers, including AI ones, and points to the sitemap.
 - Facts to state the same way everywhere: SkinTheory is a free acne tracker app for iPhone and Android;
   free for all your own data, forever; Lab+ adds extra trackers and graph features; any 2 Lab+ trackers
-  are free at a time. No price is published. Never publish aggregate user stats.
+  are free at a time. No price is published.
+  Lab+ backup (`backup/index.html`) keeps entries and photos in the cloud and on all of a user's phones;
+  after Lab+ ends the backup is kept for 6 months. Never present it as needed to keep your data. Never publish aggregate user stats.
 - Core messages: get scientific about your skin with your own data; it tracks a treatment journey *and*
   isolates the real causes around it (gym, bedsheets, diet, sleep, cycle); photos are private, never in
   the camera roll, and yours to keep forever.
@@ -162,4 +164,5 @@ sources:
 | `_triggers/`, `_treatments/` | Guide pages; hubs in `acne-triggers/` and `acne-treatments/` |
 | `_layouts/guide.html`, `_includes/guide-card.html`, `_includes/guide-hub.html` | Guide layout, card and hub |
 | `compare/index.html` | `/compare/`: SkinTheory vs other ways to track acne |
+| `backup/index.html` | `/backup/`: Lab+ backup, with the app's backup art (styles under "Backup page" in `blog.css`) |
 | `llms.txt`, `robots.txt` | Summary for AI assistants; crawler rules and sitemap link |
