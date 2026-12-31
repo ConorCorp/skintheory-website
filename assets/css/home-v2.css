@@ -197,8 +197,12 @@
 }
 
 .stance-mark {
-  grid-row: span 2;
+  grid-row: span 3;
   width: 76px;
+}
+
+.stance .treat-link {
+  margin-top: 6px;
 }
 
 .stance .h3 {

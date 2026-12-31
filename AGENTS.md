@@ -103,7 +103,10 @@ whenever features, trackers or pricing change:
   after Lab+ ends the backup is kept for 6 months. Never present it as needed to keep your data. Never publish aggregate user stats.
 - Core messages: get scientific about your skin with your own data; it tracks a treatment journey *and*
   isolates the real causes around it (gym, bedsheets, diet, sleep, cycle); photos are private, never in
-  the camera roll, and yours to keep forever.
+  the camera roll, and yours to keep forever; it is a toolbox that works with any routine or prescription,
+  not a treatment and not built around one product.
+- `compare/index.html` names other companies. State only what their own websites say, keep the
+  "Checked in <month year>" note current, and re-check the tables when you edit them.
 
 ## Writing a guide (acne triggers and treatments)
 
@@ -163,6 +166,6 @@ sources:
 | `_tools/cover/cover.html` | Cover template used by `make cover` |
 | `_triggers/`, `_treatments/` | Guide pages; hubs in `acne-triggers/` and `acne-treatments/` |
 | `_layouts/guide.html`, `_includes/guide-card.html`, `_includes/guide-hub.html` | Guide layout, card and hub |
-| `compare/index.html` | `/compare/`: SkinTheory vs other ways to track acne |
+| `compare/index.html` | `/compare/`: SkinTheory vs other ways to track acne, acne products (Proactiv, Curology) and other tracker apps |
 | `backup/index.html` | `/backup/`: Lab+ backup, with the app's backup art (styles under "Backup page" in `blog.css`) |
 | `llms.txt`, `robots.txt` | Summary for AI assistants; crawler rules and sitemap link |
