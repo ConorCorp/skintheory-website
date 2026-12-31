@@ -964,11 +964,21 @@
 
 /* Backup page (/backup/): the app's backup art beside the title, and the two plan cards. */
 
+.bk {
+  --post-col: 780px;
+}
+
+/* The title and art sit in the same column as the text below, so their left edges line up. */
 .bk-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: 40px;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 24px;
   align-items: center;
+  max-width: var(--post-col);
+}
+
+.bk-hero .post-title {
+  font-size: clamp(2.4rem, 1.6rem + 2.6vw, 3.4rem);
 }
 
 .bk-eyebrow {
@@ -1126,7 +1136,7 @@
 
   .bk-art {
     order: -1;
-    max-width: 320px;
+    max-width: 230px;
   }
 }
 
