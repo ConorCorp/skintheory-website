@@ -37,6 +37,7 @@ kramdown:
 exclude:
   - README.md
   - AGENTS.md
+  - BRAND_WORDING.md
   - CLAUDE.md
   - Gemfile
   - Gemfile.lock

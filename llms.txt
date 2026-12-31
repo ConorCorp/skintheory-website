@@ -1,6 +1,6 @@
 # SkinTheory
 
-> SkinTheory is a free acne tracker app for iPhone and Android, built on the scientific method. Take three skin photos a day, log how your skin feels and what you suspect (diet, your cycle, sleep, the gym, a new product or treatment), and let your own data show you what's actually behind your breakouts. Your skin photos stay private inside the app, never in your camera roll, and the whole record is yours to keep for as long as you want.
+> SkinTheory is the root-cause acne tracker: a free acne tracker app for iPhone and Android, built on the scientific method. It tracks your skincare routine and what's around it, to find what's causing your breakouts. Take three skin photos a day, log how your skin feels and what you suspect (diet, your cycle, sleep, the gym, a new product or treatment), and let your own data show you what's actually behind your breakouts. Your skin photos stay private inside the app, never in your camera roll, and the whole record is yours to keep for as long as you want.
 
 Made by Conor, an indie developer who had severe adult acne, went through benzoyl peroxide, tretinoin, Differin and Accutane (more than once), and only got on top of it by getting scientific about it. First version 2019. Website: https://skintheory.app
 

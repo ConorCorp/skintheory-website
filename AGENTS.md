@@ -105,6 +105,8 @@ whenever features, trackers or pricing change:
   isolates the real causes around it (gym, bedsheets, diet, sleep, cycle); photos are private, never in
   the camera roll, and yours to keep forever; it is a toolbox that works with any routine or prescription,
   not a treatment and not built around one product.
+- `BRAND_WORDING.md`: the descriptor ("the root-cause acne tracker"), the headline and the brand line
+  ("Your pocket skin lab"), and where each one goes. Read it before writing a title, tagline or intro.
 - `compare/index.html` names other companies. State only what their own websites say, keep the
   "Checked in <month year>" note current, and re-check the tables when you edit them.
 
@@ -169,3 +171,4 @@ sources:
 | `compare/index.html` | `/compare/`: SkinTheory vs other ways to track acne, acne products (Proactiv, Curology) and other tracker apps |
 | `backup/index.html` | `/backup/`: Lab+ backup, with the app's backup art (styles under "Backup page" in `blog.css`) |
 | `llms.txt`, `robots.txt` | Summary for AI assistants; crawler rules and sitemap link |
+| `BRAND_WORDING.md` | The lines SkinTheory is known by and when to use each (not published) |
