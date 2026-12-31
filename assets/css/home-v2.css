@@ -182,36 +182,23 @@
 }
 
 .stances {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  margin-top: 96px;
+  max-width: 900px;
+  margin: 96px auto 0;
 }
 
 .stance {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 28px;
+  align-items: center;
   padding: 32px 36px;
   border: 2px dashed #aeb9e6;
   border-radius: 32px;
 }
 
 .stance-mark {
-  display: flex;
-  align-items: flex-end;
-  height: 76px;
-  margin-bottom: 20px;
-}
-
-.stance-mark .mascot {
-  width: 57px;
-}
-
-.stance-icon {
-  width: 60px;
-  fill: none;
-  stroke: var(--blue-bright);
-  stroke-width: 4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  grid-row: span 2;
+  width: 76px;
 }
 
 .stance .h3 {
@@ -290,8 +277,7 @@
 
 @media (max-width: 820px) {
   .versus,
-  .suspect-grid,
-  .stances {
+  .suspect-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -316,13 +302,16 @@
     border-radius: 24px;
   }
 
-  .stances {
-    gap: 16px;
-  }
-
   .stance {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 16px;
     padding: 26px 22px;
     border-radius: 24px;
+  }
+
+  .stance-mark {
+    grid-row: auto;
+    width: 56px;
   }
 
   .promises {
