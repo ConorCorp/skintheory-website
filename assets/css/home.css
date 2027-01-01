@@ -25,7 +25,7 @@
 .hero-title {
   margin: 0 0 30px;
   font-weight: 800;
-  font-size: clamp(2.8rem, 5.4vw, 4.9rem);
+  font-size: clamp(2.7rem, 5.2vw, 4.7rem);
   line-height: 0.92;
   letter-spacing: -0.045em;
   text-wrap: nowrap;
@@ -1154,7 +1154,7 @@
   }
 
   .hero-title {
-    font-size: clamp(2rem, 10.2vw, 4.9rem);
+    font-size: clamp(2rem, 10vw, 4.7rem);
   }
 
   .hero-visual {

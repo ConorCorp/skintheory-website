@@ -6,7 +6,7 @@ The few lines SkinTheory is known by, and where each one goes. Product facts
 | Line | What it is for | Use it |
 | --- | --- | --- |
 | **The root-cause acne tracker** | The descriptor: what SkinTheory is, in the words we want others to repeat. | Wherever SkinTheory is introduced or referenced: search and share descriptions, share titles, the first line of `llms.txt`, the compare page, footers, store listings, press and bios. Write it as "SkinTheory is the root-cause acne tracker" or "SkinTheory, the root-cause acne tracker". |
-| **Don’t just treat acne: find its root cause** | The headline: the hook for someone who has never heard of us. | The landing page hero and ads. One per page. |
+| **Don’t just treat your acne. Find the root cause.** (no punctuation on the homepage, where it sits on two lines) | The headline: the hook for someone who has never heard of us. | The landing page hero and ads. One per page. |
 | **Your pocket skin lab** | The brand line: how it feels. You are the scientist and this is your kit. | Where the reader already knows what the app does: a section heading further down a page, store screenshots, social posts, emails, in-app copy. |
 | **A toolbox for understanding your own skin** | Body copy that explains the brand line. | In a sentence, never as a heading. |
 | **Track your routine. Find your triggers.** | The two halves of the app, as a short pair. | A subheading or caption when both halves need saying quickly. |
