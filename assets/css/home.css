@@ -25,7 +25,7 @@
 .hero-title {
   margin: 0 0 30px;
   font-weight: 800;
-  font-size: clamp(2.6rem, 5vw, 4.3rem);
+  font-size: clamp(2.8rem, 5.4vw, 4.9rem);
   line-height: 0.92;
   letter-spacing: -0.045em;
   text-wrap: nowrap;
@@ -42,6 +42,29 @@
 .line-in {
   display: inline-block;
   animation: rise 0.95s var(--ease-out) both;
+}
+
+/* The lead-in line sits small and quiet above the line that carries the point. */
+.line-lead {
+  margin-bottom: 0.14em;
+  font-size: 0.46em;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink-muted);
+}
+
+/* The last line has room below it for the underline, which the clipping box would cut off. */
+.hero-title .line:last-child {
+  margin-bottom: -0.26em;
+  padding-bottom: 0.26em;
+}
+
+.hero-mark {
+  text-decoration: underline;
+  text-decoration-color: var(--pink);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.1em;
+  text-decoration-skip-ink: none;
 }
 
 .hero-lede {
@@ -1109,7 +1132,7 @@
   }
 
   .hero-title {
-    font-size: clamp(1.9rem, 9.4vw, 4.3rem);
+    font-size: clamp(2rem, 10.2vw, 4.9rem);
   }
 
   .hero-visual {
